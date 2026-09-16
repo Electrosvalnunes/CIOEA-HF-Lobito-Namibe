@@ -1,0 +1,42 @@
+{
+  "model": "NTIA/ITS LFMF",
+  "python_package": "proplib-lfmf==1.1.0",
+  "study_component": "ITU-R P.368 ground-wave baseline",
+  "created_utc": "2026-09-13T02:50:31.172749+00:00",
+  "n_cases": 45,
+  "distances_nm": [
+    2,
+    5,
+    12,
+    20,
+    40
+  ],
+  "distances_km": [
+    3.704,
+    9.26,
+    22.224,
+    37.04,
+    74.08
+  ],
+  "frequencies_mhz": [
+    3.0,
+    4.12,
+    6.23,
+    8.29,
+    12.35,
+    16.53,
+    18.83,
+    22.16,
+    25.11
+  ],
+  "baseline": {
+    "h_tx_m": 10.0,
+    "h_rx_m": 10.0,
+    "P_tx_W": 80.0,
+    "N_s": 301.0,
+    "epsilon_r": 70.0,
+    "sigma_S_per_m": 5.0,
+    "polarization": "Vertical"
+  },
+  "interpretation_note": "Ground-wave outputs are analysed separately from VOACAP sky-wave outputs. Do not add received powers from the two models directly."
+}

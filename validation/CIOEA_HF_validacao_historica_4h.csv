@@ -1,0 +1,7 @@
+UTC,MUF_MHz,Best_HF_Freq_MHz,REL_pct,SNR_dBHz,Interpretation
+0,3.6,3.0,89,52,Below 90% requirement in strict HF
+4,2.49,3.0,50,38,Below 90% requirement in strict HF
+8,8.01,6.0,97,56,Meets 90% requirement
+12,8.24,6.0,84,49,Below 90% requirement
+16,8.64,6.0,99,60,"Meets 90% requirement; 5 MHz also REL=99%, lower SNR"
+20,5.04,3.0,99,58,Meets 90% requirement

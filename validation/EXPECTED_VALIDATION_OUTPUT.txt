@@ -1,0 +1,7 @@
+SNR correlation: 0.984237
+REL correlation: 0.972678
+SDBW correlation: 0.988439
+SNR MAE dB: 3.233333
+REL MAE fraction: 0.045333
+SDBW MAE dB: 3.262500
+Automatic frequency match: 100.0% (24 hours)

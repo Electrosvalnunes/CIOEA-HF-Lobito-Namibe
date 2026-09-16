@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the associated article."
+title: "CIOEA HF Lobito–Namibe: Reproducibility Code and Data"
+type: software
+authors:
+  - family-names: "Sebastião"
+    given-names: "Osvaldo Ló Nunes"
+  - family-names: "Salvador"
+    given-names: "Fernando Paulo"
+version: 1.0.0
+date-released: 2026-09-15
+repository-code: "REPLACE_WITH_GITHUB_URL"
+preferred-citation:
+  type: article
+  title: "Predictive Analysis of HF Propagation for Maritime Communications along Angola's Southern Coast: Link Reliability at the Ports of Lobito and Namibe"
+  authors:
+    - family-names: "Sebastião"
+      given-names: "Osvaldo Ló Nunes"
+    - family-names: "Salvador"
+      given-names: "Fernando Paulo"
+  year: 2026

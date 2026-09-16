@@ -1,0 +1,7 @@
+Required antenna files already installed during validation:
+
+~/itshfbc/antennas/gp/txgp.ant
+SHA256 00edf05128197b77b4bfe01136c25eb4055ba3abdcb92854790510a243891ce4
+
+~/itshfbc/antennas/gp/rxgp.ant
+SHA256 4062e20baf670eb9f55267c659c444db48cd85c61d9d6dbd78a673adb2c09046

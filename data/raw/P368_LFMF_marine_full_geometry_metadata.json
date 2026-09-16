@@ -1,0 +1,20 @@
+{
+  "model": "NTIA/ITS LFMF",
+  "python_package": "proplib-lfmf==1.1.0",
+  "study_component": "ITU-R P.368 homogeneous-sea ground-wave over actual marine link lengths",
+  "created_utc": "2026-09-13T03:11:12.094263+00:00",
+  "n_geometries": 90,
+  "n_frequencies": 9,
+  "n_cases": 810,
+  "baseline": {
+    "h_tx_m": 10.0,
+    "h_rx_m": 10.0,
+    "P_tx_W": 80.0,
+    "N_s": 301.0,
+    "epsilon_r": 70.0,
+    "sigma_S_per_m": 5.0,
+    "polarization": "Vertical"
+  },
+  "important_limitation": "Each path is treated as homogeneous smooth sea over the full port-vessel great-circle distance. This is a maritime baseline, not a mixed land/sea path solution.",
+  "integration_note": "Do not add P.368 and VOACAP received powers directly. Compare them as separate propagation regimes."
+}
