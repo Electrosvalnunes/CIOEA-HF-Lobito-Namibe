@@ -1,0 +1,10 @@
+HD/.5/.10 NVIS  :type 23 ITSA-1 Horizontal half-wave dipole, low height (NVIS)
+ 8     8 parameters
+  0.00  [ 1] Max Gain dBi..:
+  23    [ 2] Antenna Type..:
+  15    [ 3] Dielectric....:
+.00300  [ 4] Conductivity..:
+ 5.000  [ 5] Operating Freq:
+  -.50  [ 6] Antenna Length:
+  -.15  [ 7] Antenna Height:
+   0.0  [ 8] Gain ab dipole:

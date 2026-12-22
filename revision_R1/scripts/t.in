@@ -1,0 +1,36 @@
+PathName "test"
+PathTXName "NAMIBE"
+Path.L_tx.lat -15.20
+Path.L_tx.lng 12.13
+TXAntFilePath "ISOTROPIC"
+TXGOS 0.0
+PathRXName "VESSEL"
+Path.L_rx.lat -12.58
+Path.L_rx.lng 13.17
+RXAntFilePath "ISOTROPIC"
+RXGOS 0.0
+AntennaOrientation "TX2RX"
+Path.year 2026
+Path.month 6
+Path.hour 4, 8, 12, 16, 20, 24
+Path.SSN 89
+Path.frequency 2.19, 3.00, 4.12, 6.23, 8.29, 12.35, 16.53, 18.83, 22.16, 25.11
+Path.txpower -10.97
+Path.BW 1.0
+Path.SNRr 45.0
+Path.SNRXXp 90
+Path.ManMadeNoise "RESIDENTIAL"
+Path.Modulation "ANALOG"
+Path.SorL "SHORTPATH"
+RptFileFormat "RPT_D | RPT_E | RPT_PR | RPT_NOISETOTAL | RPT_NOISETOTALD | RPT_NOISESOURCES | RPT_SNR | RPT_BCR | RPT_OCR"
+LL.lat -12.58
+LL.lng 13.17
+LR.lat -12.58
+LR.lng 13.17
+UL.lat -12.58
+UL.lng 13.17
+UR.lat -12.58
+UR.lng 13.17
+latinc 1.0
+lnginc 1.0
+DataFilePath "/home/claude/ext/iturhf/P533/Data/"

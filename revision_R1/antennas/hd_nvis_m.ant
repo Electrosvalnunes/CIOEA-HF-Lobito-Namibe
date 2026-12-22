@@ -1,0 +1,10 @@
+HD 30m@9m NVIS  :type 23 ITSA-1 Horizontal dipole 30 m long at 9 m height (NVIS)
+ 8     8 parameters
+  0.00  [ 1] Max Gain dBi..:
+  23    [ 2] Antenna Type..:
+  15    [ 3] Dielectric....:
+.00300  [ 4] Conductivity..:
+ 5.000  [ 5] Operating Freq:
+ 30.00  [ 6] Antenna Length:
+  9.00  [ 7] Antenna Height:
+   0.0  [ 8] Gain ab dipole:
